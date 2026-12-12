@@ -27,10 +27,10 @@ jobs:
       - uses: gradle/actions/setup-gradle@v4
 
       - name: Build APK
-        run: gradle -p project assembleDebug
+        run: gradle -p project/VOLCANO_RMC_Android_CloudBuild assembleDebug
 
       - uses: actions/upload-artifact@v4
         with:
           name: VOLCANO-RMC-APK
-          path: project/app/build/outputs/apk/debug/app-debug.apk
+          path: project/VOLCANO_RMC_Android_CloudBuild/app/build/outputs/apk/debug/app-debug.apk
           
